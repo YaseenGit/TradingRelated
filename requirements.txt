@@ -1,0 +1,9 @@
+pandas
+numpy
+yfinance
+tensorflow
+scikit-learn
+pydrive2
+google-auth
+google-auth-oauthlib
+google-auth-httplib2

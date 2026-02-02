@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.h5
+*.csv
+client_secrets.json
+service_account.json
+mycreds.txt
+.DS_Store
